@@ -3,7 +3,7 @@
     "Author": "Nainaiowo",
     "Name": "Project Afterglow",
     "InternalName": "ProjectAfterglow",
-    "AssemblyVersion": "0.6.0.1",
+    "AssemblyVersion": "0.6.0.2",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Nainaiowo/project-afterglow",
@@ -17,17 +17,17 @@
       "camera",
       "eyes"
     ],
-    "Changelog": "- Fixed: the key is also accepted on PCs where one of the two ways to the key server leads nowhere.\n- Changed: when the key server can't be reached, the window says why, with a short word to pass on.",
+    "Changelog": "- New: when this PC can't find or reach the key server, Afterglow looks up its address a second way and tries again by itself.",
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798452909,
+    "LastUpdate": 1798453801,
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.1/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.2/latest.zip"
   }
 ]
