@@ -1,0 +1,33 @@
+[
+  {
+    "Author": "Nainaiowo",
+    "Name": "Project Afterglow",
+    "InternalName": "ProjectAfterglow",
+    "AssemblyVersion": "0.6.0.0",
+    "DalamudApiLevel": 15,
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Nainaiowo/project-afterglow",
+    "Punchline": "Posing, eyes, light and photos for group pose.",
+    "Description": "Everything for a group pose photo in one calm window. Pull a hand and the body follows, turn eyes to the lens, build light that fits the scene, keep the eyes sharp, take photos with a real lens and remember how every picture was made. Works alone, and next to Ktisis and Brio. Open it with /afterglow. It is in a closed test and needs a key.",
+    "Tags": [
+      "gpose",
+      "posing",
+      "photo",
+      "light",
+      "camera",
+      "eyes"
+    ],
+    "Changelog": "- New: posing no longer needs or uses Brio. With Brio around, poses change over to it and back by themselves. You can turn that off.\n- New: rings and arrows on the picture for the chosen part, up and down for the whole character, exact numbers, both sides at once, and \"Hold still\".\n- New: old and broken poses are fixed before they are used, and \"Leave something out\" keeps the parts you choose as they are.\n- New: the sliders of the face start from the face a pose file brought. Both sides reach the same place, and a double click gives that part back.\n- New: \"Save this pose\" on every tab of the Pose page.\n- New: the small window can show the photo exactly as it will be, with your guide lines. It keeps its size when the game changes its resolution.\n- New: 22 picture shapes and any in between, \"Wide shots\", and the rest of the screen can be darkened up to black.\n- New: the reference sheet shows all sides through all lenses, yours included.\n- New: \"Light on spots\". Click as many spots on the picture as you like, and each one gets light, reflects it into the camera, or throws it back at the character. Spots on a body move along with it.\n- New: lights can be up to ten times as bright, all of them, one look or one light. On the picture, Ctrl and the mouse wheel do it too.\n- New: \"Your own\" picture shape. Pull the edges and corners of the frame on the picture, move it by its label, or set its size.\n- New: the small window runs as smoothly as you like, up to every frame of your game, and two buttons turn it for tilted pictures.\n- New: the whole character can be pulled anywhere, up in the air too. \"Characters stay on the ground\" brings the old way back.\n- New: \"Hidden skies\", the ones a place has for quests and cutscenes, to choose by hand.\n- Changed: a new light comes from where your camera is, and \"Distance\" fits to it.\n- Changed: \"In numbers\" is called \"Value Sliders\".\n- Changed: the best sky for a mood is found in about a third of the pictures. It looks only at weathers the place really has, wants a background to see, and keeps the night out of bright moods.\n- Changed: when the plugin updates in the middle of a picture, the whole shot comes back.\n- Changed: the plugin is called ProjectAfterglow inside Dalamud too. Settings, shots, autosaves and looks from before come along by themselves.\n- Fixed: lights turned all the way down no longer swallow every new light, and Afterglow says so with a button to bring them back.\n- Fixed: eyes stay in their sockets when an old pose is put right.\n- Fixed: going back to a shot poses everyone again, also when only the face was mixed.\n- Fixed: a second click on a light on the picture lets go of it.",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "DownloadCount": 0,
+    "LastUpdate": 1798445871,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "AcceptsFeedback": false,
+    "DownloadLinkInstall": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.6.0.0/latest.zip"
+  }
+]
