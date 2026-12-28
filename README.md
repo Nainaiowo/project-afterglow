@@ -35,6 +35,7 @@ It needs no other posing tool, and works next to Brio and Ktisis. Everything can
 - A key is for one PC, unless you were told otherwise. On a second PC it is refused, and the first one keeps working.
 - For a new PC, ask Chocomisu to free the old one.
 - To check the key, Afterglow sends the key and a scrambled number for your PC to its key server. Your name, your character and your pictures are never sent.
+- If your PC can't find that server, Afterglow asks Cloudflare's public address book (1.1.1.1) where it is.
 - After that it asks again quietly about once a week. If the server can't be reached, Afterglow keeps working for up to two weeks.
 
 ## If something is wrong
