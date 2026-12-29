@@ -24,11 +24,14 @@ That's all. You enter the key once, and updates keep it. `/afterglow` or `/glow`
 - **Eyes** turns them to the lens, to someone else or to a spot.
 - **Light** has fifty looks, thirty-three patterns, lights on any spot you click, and light read from a photo. It also finds the best time and weather for a mood.
 - **Focus** keeps an eye sharp, and photos can have the blur of a real lens.
-- **Camera** has saved views, picture shapes of any size, guide lines and a small window that shows the photo as it will be.
-- **Photo** takes pictures up to four times as wide and high as the screen, and reference sheets from all sides.
+- **Camera** has saved views, picture shapes of any size, eleven kinds of guide lines and a small window that shows the photo as it will be. For tall photos, turn the camera on its side: the large preview shows the picture upright, and lights, body and rings can be pulled right on it.
+- **ReShade** reads your shot and makes a preset for it. Choose one of 46 moods, each shown on your own picture, and Afterglow builds it out of the shaders you have. It works with GShade too. You switch to the finished preset in ReShade or GShade yourself.
+- **Photo** takes 4K photos with real pixels, pictures up to four times as wide and high as the screen, and reference sheets from all sides.
 - **Takes** remembers how every picture was made and brings it back, poses too.
 
 It needs no other posing tool, and works next to Brio and Ktisis. Everything can be undone.
+
+**What's new** at the bottom left of the window lists the changes of every version. Afterglow also tells you in chat when a new version is out. For that it looks at the download list on GitHub about once an hour, and the settings have a switch to turn it off.
 
 ## Your key
 
