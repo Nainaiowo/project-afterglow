@@ -40,6 +40,7 @@ It needs no other posing tool, and works next to Brio and Ktisis. Everything can
 - To check the key, Afterglow sends the key and a scrambled number for your PC to its key server. Your name, your character and your pictures are never sent.
 - If your PC can't find that server, Afterglow asks Cloudflare's public address book (1.1.1.1) where it is.
 - After that it asks again quietly about once a week. If the server can't be reached, Afterglow keeps working for up to two weeks.
+- After an update Afterglow needs that server once before it opens. If it can't be reached, Afterglow tries again by itself.
 
 ## If something is wrong
 
