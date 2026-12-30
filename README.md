@@ -19,17 +19,75 @@ That's all. You enter the key once, and updates keep it. `/afterglow` or `/glow`
 
 ## What it does
 
-- **Shot** looks at your picture and says what could be better, mostly with a button that fixes it.
-- **Pose** moves the body the way a body moves. Pull a hand, and elbow and shoulder follow. There are gestures, hand shapes, expressions, rings and arrows, and every single bone. Old and broken pose files are put right before they are used. Every pose is shown on your own character, and the Motion tab has the emotes and motions of the game to pose on from.
-- **Eyes** turns them to the lens, to someone else or to a spot.
-- **Light** makes sets of lights for the shot in front of you. It has fifty looks, thirty-three patterns, lights on any spot you click, and light read from a photo. It also finds the best time and weather for a mood.
-- **Focus** keeps an eye sharp, and photos can have the blur of a real lens.
-- **Camera** has saved views, picture shapes of any size, eleven kinds of guide lines and a small window that shows the photo as it will be. For tall photos, turn the camera on its side: the large preview shows the picture upright, and lights, body and rings can be pulled right on it.
-- **ReShade** reads your shot, its light and its colours, and makes a preset for it. It suggests looks made for that shot, or you choose one of 46 moods, each shown on your own picture. Afterglow builds them out of the shaders you have, iMMERSE or not. *Follow the scene* makes the look again by itself when the light changes, and ReShade shows it right away. That needs ReShade 6.3 or newer. Presets work with GShade too, and there you switch to them yourself.
-- **Photo** takes 4K photos with real pixels, pictures up to four times as wide and high as the screen, and reference sheets from all sides.
-- **Takes** remembers how every picture was made and brings it back, poses too.
+These are the pages of the window, and what they do for you.
 
-It needs no other posing tool, and works next to Brio and Ktisis. Everything can be undone.
+### Shot
+
+Tells you what could be better in your picture, mostly with a button that fixes it.
+
+- *Set up this shot* does the eyes, the focus, the light, the horizon and the time of day in one click, or only the ones you choose.
+- *Ideas* tries other framings, lenses, lights, times of day and weather, takes a picture of each, and you click the one you like.
+
+### Pose
+
+The body moves the way a body moves. Pull a hand, and elbow and shoulder follow. Let it touch a cheek or a table, and it stays there.
+
+- There are 67 gestures, 48 hand shapes and 78 expressions, each shown on your own character. Every single bone can be moved, too.
+- *Motion* has the emotes and over a thousand motions from the story. Stop one anywhere and pose on from there.
+- *Saved* shows your pose files from Ktisis, Brio, Anamnesis and CMTool on your own character. Old and broken ones are put right first.
+- `/glow pose` saves your pose anywhere, even in the middle of a dance.
+
+### Eyes
+
+Turn them to the lens, to someone else or to a spot. A note tells you when they can't turn that far.
+
+### Light
+
+Lights that fit the scene in front of you, with the face as bright as it should be.
+
+- There are fifty looks, each shown on your own face, and thirty-three patterns from blinds to hearts.
+- Click any spot to light it, or bring a photo and get the same light around your character.
+- *Sky* sets the time and the weather, which only you see, or finds the best of both for a mood.
+
+### Focus
+
+Keep an eye sharp, whatever moves. Photos can have the blur of a real lens, and lights in the background can become hearts or stars.
+
+### Camera
+
+Saved views, picture shapes of any size and eleven kinds of guide lines. A small window can show the photo as it will be.
+
+- For tall photos, turn the camera on its side. The large preview shows the picture upright, and lights, body and rings can be pulled right on it.
+- *Free cam* flies with the keys and the mouse. The camera comes back when you stop, or stays where you want it.
+
+### ReShade or GShade
+
+Afterglow suggests looks made for the light and the colours of your picture, or you choose one of 46 moods. Each is shown on your own picture.
+
+- Looks are built out of the shaders you have, with or without iMMERSE. Your own presets are never changed.
+- *Automatic look* puts one on your game and keeps it fitting when the light changes. That needs ReShade 6.3 or newer, or a current GShade. With older ones you choose the finished preset there yourself.
+- If your game uses DXVK, photos taken with Afterglow come without these effects for now. The screenshot key of ReShade or GShade has them.
+
+### Photo
+
+Pictures without any windows: as large as the screen, in 4K, or up to four times as wide and high, all with real pixels.
+
+- Large photos can also look at everybody from close by, so hair and jewelry come out finer.
+- Reference sheets show your character from all sides in one picture.
+- *Save for painting* keeps the depth, a mask of the character and the main colours next to the picture, for Clip Studio, Photoshop and the like.
+
+### Takes
+
+Afterglow remembers how your photos and screenshots were made, and brings back all of it or only a part, poses too.
+
+- Your group pose also saves itself about every minute. Open group pose in the same place within a day, and Afterglow offers you the last one.
+
+### And everywhere
+
+- It needs no other posing tool, and works next to Brio and Ktisis. Poses can go over to them and come back.
+- *Search* finds everything in the window, also when you call it something else.
+- Changes to pose, eyes, light, focus, sky and camera can be undone.
+- Switches in the settings keep Afterglow away from the head, the eyelids, the blur or the sky.
 
 **What's new** at the bottom left of the window lists the changes of every version. Afterglow also tells you in chat when a new version is out. For that it looks at the download list on GitHub about once an hour, and the settings have a switch to turn it off.
 
@@ -37,7 +95,7 @@ It needs no other posing tool, and works next to Brio and Ktisis. Everything can
 
 - A key is for one PC, unless you were told otherwise. On a second PC it is refused, and the first one keeps working.
 - For a new PC, ask Chocomisu to free the old one.
-- To check the key, Afterglow sends the key and a scrambled number for your PC to its key server. Your name, your character and your pictures are never sent.
+- To check the key, Afterglow sends the key, a scrambled number for your PC and its own version to its key server. Your name, your character and your pictures are never sent.
 - If your PC can't find that server, Afterglow asks Cloudflare's public address book (1.1.1.1) where it is.
 - After that it asks again quietly about once a week. If the server can't be reached, Afterglow keeps working for up to two weeks.
 - After an update Afterglow needs that server once before it opens. If it can't be reached, Afterglow tries again by itself.
