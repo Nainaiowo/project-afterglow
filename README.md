@@ -30,9 +30,12 @@ Tells you what could be better in your picture, mostly with a button that fixes 
 
 ### Pose
 
-The body moves the way a body moves. Pull a hand, and elbow and shoulder follow. Let it touch a cheek or a table, and it stays there.
+The body moves the way a body moves. Your character stands right on the page: pull a hand, there or on the picture in the game, and elbow and shoulder follow. Let it touch a cheek or a table, and it stays there.
 
 - There are 67 gestures, 48 hand shapes and 78 expressions, each shown on your own character. Every single bone can be moved, too.
+- Face, hair, hands, feet, tail and clothes each open large, and *Find a part* knows every part by its everyday name.
+- Faces can be shaped by hand: lips, cheeks, brows, lids and nose.
+- Your character stops as soon as you touch a bone or load a pose, and goes on after *Stop posing*.
 - *Motion* has the emotes and over a thousand motions from the story. Stop one anywhere and pose on from there.
 - *Saved* shows your pose files from Ktisis, Brio, Anamnesis and CMTool on your own character. Old and broken ones are put right first.
 - `/glow pose` saves your pose anywhere, even in the middle of a dance.
@@ -47,7 +50,8 @@ Lights that fit the scene in front of you, with the face as bright as it should 
 
 - There are fifty looks, each shown on your own face, and thirty-three patterns from blinds to hearts.
 - Click any spot to light it, or bring a photo and get the same light around your character.
-- *Sky* sets the time and the weather, which only you see, or finds the best of both for a mood.
+- In bright places your lights come on top of the daylight. For looks that need the dark, *Turn the scene down* makes it dark enough, and *Scene light* sets it by hand.
+- *Sky* sets the time and the weather, which only you see. *Best sky* finds the best of both for a mood, and *See the whole day* shows every hour in every weather at once.
 
 ### Focus
 
@@ -59,6 +63,7 @@ Saved views, picture shapes of any size and eleven kinds of guide lines. A small
 
 - For tall photos, turn the camera on its side. The large preview shows the picture upright, and lights, body and rings can be pulled right on it.
 - *Free cam* flies with the keys and the mouse. The camera comes back when you stop, or stays where you want it.
+- *Leave the camera to me* keeps Afterglow away from the camera, so the mouse and other plugins have it to themselves.
 
 ### ReShade or GShade
 
@@ -66,7 +71,6 @@ Afterglow suggests looks made for the light and the colours of your picture, or 
 
 - Looks are built out of the shaders you have, with or without iMMERSE. Your own presets are never changed.
 - *Automatic look* puts one on your game and keeps it fitting when the light changes. That needs ReShade 6.3 or newer, or a current GShade. With older ones you choose the finished preset there yourself.
-- If your game uses DXVK, photos taken with Afterglow come without these effects for now. The screenshot key of ReShade or GShade has them.
 
 ### Photo
 
@@ -84,7 +88,7 @@ Afterglow remembers how your photos and screenshots were made, and brings back a
 
 ### And everywhere
 
-- It needs no other posing tool, and works next to Brio and Ktisis. Poses can go over to them and come back.
+- It needs no other posing tool, and works next to Brio and Ktisis. With Brio you can go back and forth: the pose you made is there as soon as you switch, and undo brings yours back.
 - *Search* finds everything in the window, also when you call it something else.
 - Changes to pose, eyes, light, focus, sky and camera can be undone.
 - Switches in the settings keep Afterglow away from the head, the eyelids, the blur or the sky.
