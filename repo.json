@@ -3,7 +3,7 @@
     "Author": "Nainaiowo",
     "Name": "Project Afterglow",
     "InternalName": "ProjectAfterglow",
-    "AssemblyVersion": "0.9.1.0",
+    "AssemblyVersion": "0.10.0.0",
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Nainaiowo/project-afterglow",
@@ -17,17 +17,17 @@
       "camera",
       "eyes"
     ],
-    "Changelog": "- Fixed: The game no longer crashes in group pose when you use GShade or ReShade together with DXVK\n- With DXVK, photos from Afterglow come without the effects of GShade or ReShade. The Photo page says how you get a picture with them\n- Afterglow travels in a locked box inside its download now, and your key opens it. All that changes for you: the first start after an update needs the internet for a moment\n- When the key server can't be reached, Afterglow tries again by itself until it is there",
+    "Changelog": "- The Pose page is made anew. Your character stands right on the page. Pull at any part, there or on the picture in the game, and the rest of the body follows\n- Small parts are easy to find now. Face, hair, hands, feet, tail and clothes each open large, and whatever the mouse is on lights up and says its name. The long lists of bones are gone\n- Fingers, toes, strands of hair, ears, tails and skirts bend as one piece, or joint by joint\n- Faces can be shaped by hand: lips, cheeks, brows, lids and nose. The skin around goes along, as far as you like\n- The spot you grab stays under the mouse. Scroll to get closer, and hold the right button to look around\n- \"Find a part\" knows every part by its everyday name\n- Expressions, hand shapes and places for hands stand next to the part they belong to\n- Going back and forth between Afterglow and Brio works now. Brio has the pose you made here as soon as you go there, whatever you move there shows at once, and undo brings yours back. Dances, other clothes and modded bodies no longer get in the way\n- While you pose with the handles of Brio, those of Afterglow stay off the picture. One click brings them back\n- A character stops as soon as you touch a bone or load a pose, and goes on after \"Stop posing\". The two freeze buttons at the top also show when the game or Brio paused something, and end that as well\n- \"Best sky\" looks at the whole day in every weather now, instead of a few random moments. Then it goes over the best ones closely and builds lights that suit the mood and your character\n- New: \"See the whole day\" shows every hour in every weather at once. Click a moment to go there\n- Lights work in daylight. In bright places they come on top of the light that is there, and the place stays bright. For looks that need the dark, like Blinds or Neon, one click on \"Turn the scene down\" makes it dark enough, and another one brings the day back\n- New: \"Scene light\" makes the place around your character darker or brighter by hand\n- Looks, spots, \"Light from a photo\" and \"Match brightness\" no longer give up because it is bright\n- Light through blinds and other patterns no longer washes out the bright stripes on a face\n- Lights that were made for noon are fitted again when the hour or the weather changes\n- With DXVK, photos from Afterglow have the effects of GShade or ReShade as well now, like the picture on your screen. There is a switch for it on the Photo page\n- New: \"Leave the camera to me\" on the Camera page. Afterglow never moves the camera then, and the mouse and other plugins have it to themselves. Photos work as always\n- \"Test everything\" can check lights in bright sun as well\n- The search understands words like \"brighter\" and \"darker\"\n- When another plugin holds the time or the weather, Afterglow tells you instead of doing nothing\n- Shots with a very strong smile open again, also the ones from before. A broken number in a shot costs only itself now, never the whole shot\n- Going back to a shot works again when you chose somebody to stand in for another person of it\n- Large photos by key also work while the game's interface is hidden\n- Trying one place for hands after another always looks right. Shoulders no longer creep up, and a hand that is not needed goes back",
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "DownloadCount": 0,
-    "LastUpdate": 1798636900,
+    "LastUpdate": 1798677514,
     "IsHide": false,
     "IsTestingExclusive": false,
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.9.1.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.9.1.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.9.1.0/latest.zip"
+    "DownloadLinkInstall": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.10.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.10.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Nainaiowo/project-afterglow/releases/download/v0.10.0.0/latest.zip"
   }
 ]
