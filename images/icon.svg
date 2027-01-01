@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>Project Afterglow</title>
+<defs>
+<linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0" y1="118" x2="0" y2="300"><stop offset="0" stop-color="#2A2358"/><stop offset=".34" stop-color="#7A3F8F"/><stop offset=".62" stop-color="#F0688F"/><stop offset=".84" stop-color="#FFB072"/><stop offset="1" stop-color="#FFE0A0"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFBE6"/><stop offset="1" stop-color="#FFDB87"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#FFF3C4" stop-opacity=".95"/><stop offset=".45" stop-color="#FFC27A" stop-opacity=".5"/><stop offset="1" stop-color="#FF8FA8" stop-opacity="0"/></radialGradient>
+<linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B5477F"/><stop offset=".5" stop-color="#5B2F78"/><stop offset="1" stop-color="#241F4C"/></linearGradient>
+<linearGradient id="b0" gradientUnits="userSpaceOnUse" x1="386.94" y1="331.6" x2="442.91" y2="412.84"><stop offset="0" stop-color="#FF9E7C"/><stop offset="1" stop-color="#E0587F"/></linearGradient>
+<linearGradient id="b1" gradientUnits="userSpaceOnUse" x1="256" y1="407.2" x2="213.63" y2="496.29"><stop offset="0" stop-color="#FFC07A"/><stop offset="1" stop-color="#F0718A"/></linearGradient>
+<linearGradient id="b2" gradientUnits="userSpaceOnUse" x1="125.06" y1="331.6" x2="26.72" y2="339.45"><stop offset="0" stop-color="#D65A93"/><stop offset="1" stop-color="#8B3F8E"/></linearGradient>
+<linearGradient id="b3" gradientUnits="userSpaceOnUse" x1="125.06" y1="180.4" x2="69.09" y2="99.16"><stop offset="0" stop-color="#6A3C8C"/><stop offset="1" stop-color="#3B2C6C"/></linearGradient>
+<linearGradient id="b4" gradientUnits="userSpaceOnUse" x1="256" y1="104.8" x2="298.37" y2="15.71"><stop offset="0" stop-color="#3F3070"/><stop offset="1" stop-color="#262250"/></linearGradient>
+<linearGradient id="b5" gradientUnits="userSpaceOnUse" x1="386.94" y1="180.4" x2="485.28" y2="172.55"><stop offset="0" stop-color="#8A4492"/><stop offset="1" stop-color="#4B3179"/></linearGradient>
+<clipPath id="in"><path d="M424,256L340,401.49L172,401.49L88,256L172,110.51L340,110.51Z"/></clipPath><clipPath id="up"><path d="M0 0H512V300H0Z"/></clipPath>
+</defs>
+<g clip-path="url(#in)">
+<path fill="url(#sky)" d="M80 90H432V300H80Z"/>
+<circle cx="256" cy="300" r="190" fill="url(#glow)" clip-path="url(#up)"/>
+<circle cx="256" cy="300" r="88" fill="url(#sun)" clip-path="url(#up)"/>
+<path fill="url(#sea)" d="M80 300H432V420H80Z"/>
+<path fill="none" stroke="#FFE3A3" stroke-width="16" stroke-linecap="round" d="M188 326H324M214 356H298M240 386H272"/>
+</g>
+<path fill="url(#b0)" d="M424,256L284.06,498.38A244 244 0 0 0 479.94,352.89Z"/>
+<path fill="url(#b1)" d="M340,401.49L60.12,401.49A244 244 0 0 0 284.06,498.38Z"/>
+<path fill="url(#b2)" d="M172,401.49L32.06,159.11A244 244 0 0 0 60.12,401.49Z"/>
+<path fill="url(#b3)" d="M88,256L227.94,13.62A244 244 0 0 0 32.06,159.11Z"/>
+<path fill="url(#b4)" d="M172,110.51L451.88,110.51A244 244 0 0 0 227.94,13.62Z"/>
+<path fill="url(#b5)" d="M340,110.51L479.94,352.89A244 244 0 0 0 451.88,110.51Z"/>
+<path fill="none" stroke="#1B1838" stroke-width="9" stroke-linecap="round" d="M424,256L284.06,498.38M340,401.49L60.12,401.49M172,401.49L32.06,159.11M88,256L227.94,13.62M172,110.51L451.88,110.51M340,110.51L479.94,352.89"/>
+<path fill="none" stroke="#1B1838" stroke-width="9" stroke-linejoin="round" d="M424,256L340,401.49L172,401.49L88,256L172,110.51L340,110.51Z"/>
+<circle cx="256" cy="256" r="244" fill="none" stroke="#1B1838" stroke-width="14"/>
+<path fill="#FFF6DC" d="M408,34Q416.37,99.63 482,108Q416.37,116.37 408,182Q399.63,116.37 334,108Q399.63,99.63 408,34Z" stroke="#1B1838" stroke-width="12" stroke-linejoin="round" paint-order="stroke"/>
+</svg>

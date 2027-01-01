@@ -7,6 +7,7 @@
     "DalamudApiLevel": 15,
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Nainaiowo/project-afterglow",
+    "IconUrl": "https://raw.githubusercontent.com/Nainaiowo/project-afterglow/main/images/icon.png",
     "Punchline": "Posing, eyes, light and photos for group pose.",
     "Description": "Everything for a group pose photo in one calm window. Pull a hand and the body follows, turn eyes to the lens, build light that fits the scene, keep the eyes sharp, take photos with a real lens and remember how every picture was made. Works alone, and next to Ktisis and Brio. Open it with /afterglow. It is in a closed test and needs a key.",
     "Tags": [
