@@ -6,7 +6,7 @@ Afterglow is a plugin for Dalamud. **It is in a closed test and opens only with 
 
 ## What makes it special
 
-- **One click sets up your whole shot:** eyes, focus, light and a straight camera.
+- **One click lights your shot.** Afterglow looks at the place around you and adds light that fits.
 - **Bodies move like bodies.** Drag a hand, and the elbow and the shoulder follow.
 - **You see it before you choose it.** Poses, faces, hands and lighting are shown on your own character, and looks on your own shot.
 - **It paints its own looks,** up to 32 at a time, made for what you see right now. You don't need ReShade, GShade or any preset. More under [Our own shader](#our-own-shader).
@@ -28,17 +28,13 @@ That's all. You enter the key once, and updates keep it. Now open group pose: th
 
 ## What it does
 
-The buttons on the toolbar open small windows. Here is what is in them, from left to right.
+The buttons on the toolbar open small windows. Here is what is in them, from left to right. The small arrows above the toolbar show more buttons, for what is used less often.
 
-### Afterglow
+### Search
 
-The quickest way to a good photo.
+Not sure where something is? Type what you want to do in your own words, like "blurry background" or "hands on hips". Afterglow finds it, even when you call it something else.
 
-- *Set up this shot* turns the eyes to the camera, keeps them sharp, adds light that fits, straightens the camera and stops the time of day, so the sun stays where it is. You choose which of these it may do.
-- *Shot check* tells you what could be better, mostly with a button that fixes it.
-- *Ideas* takes pictures of your shot with other framings, angles, lenses, lights and eye directions. Click the one you like.
-- Type what you want to do into the search, and Afterglow finds it, even when you call it something else.
-- *Main window* has everything in one large window.
+Outside of group pose, `/glow` opens your saved shots, your poses and the settings.
 
 ### Camera
 
@@ -59,13 +55,18 @@ Fly through the place with the keys and the mouse, and take photos while you fly
 
 The body moves the way a body moves. Drag a dot on your character, and the rest follows.
 
-- *Body* moves and turns every part, with the mouse, small pads or exact numbers. Let a hand touch a cheek or a table, and it stays there. There are also 67 gestures.
+- Click a dot on your character, or choose a word in the list: *Head*, *Face*, *Arms*, *Fingers*, *Legs* and so on. You see only the parts that belong to it. *Find* knows every part by its everyday name.
+- Move and turn it with the mouse, small pads, a ball with three rings or exact numbers. Drag a ring to turn the part one way, or the middle to turn it any way. The button below the ball swaps it for a plain pad. *Left*, *Both* and *Right* choose the side.
 - *Face* has 78 expressions, as strong as you like, and sliders for lips, cheeks, brows, lids and nose.
-- *Hands* has 48 hand shapes, and every finger can be moved, too.
-- Face, hair, hands, feet, tail and clothes each open large, so small parts are easy to catch. *Find a part* knows them all by their everyday names.
+- *Arms* has 67 gestures. Let a hand touch a cheek or a table, and it stays there.
+- *Fingers* has 48 hand shapes, a slider for every finger and every joint, and one to spread them.
+- With body mods like IVCS and YAS you can also pose the toes, the belly, the soft parts of the thighs and the muscle on the upper arm. Intimate parts have a switch, *IVCS*, behind the small arrow above *Pose*. It is off at first.
+- *Body map* is a second way to choose a part: your character stands still in a window of its own, with a dot on every body part. Click the small arrow above *Pose* to find it.
+- Beside the map is a larger ball, like the one in *Pose*, that turns the chosen part.
+- Click a chosen part again to let go of it.
 - *Motion* has the emotes and over a thousand motions from the story. Stop one anywhere and pose on from there.
-- Your character holds still as soon as you touch them, and goes on after *Stop posing*.
-- Mirror a pose, move both sides at once, copy it to another character, or send it to a friend as text.
+- Your character holds still as soon as you touch them. *Stop posing*, behind *Freeze* on the toolbar, lets them move again.
+- Mirror a pose, copy it to another character, or send it to a friend as text.
 - `/glow pose` saves your pose anywhere, even in the middle of a dance.
 
 ### Light
@@ -122,17 +123,25 @@ Photos never have any windows in them.
 - Pose files from Ktisis, Brio, Anamnesis and CMTool are shown on your own character. Old and broken ones are put right first. Use them as strong as you like, mirrored, or without some parts.
 - Your group pose saves itself about once a minute. Open group pose in the same place within a day, and Afterglow offers you the last one.
 
+### Feedback
+
+The small button beside the toolbar. Write an idea or a problem, and it goes straight to Chocomisu.
+
+- She also sees the name your key was made for and your version of Afterglow, and nothing else.
+- `/glow feedback` in the chat opens it, too, also outside of group pose.
+
 ### Always at hand
 
 - *Undo* and *Redo* work for pose, eyes, light, focus, camera, sky and looks.
 - *Freeze* stops everyone, hair and clothes included.
 - *Show* chooses the dots, light icons and guide lines you see over the game. They are never in a photo.
 - *Preview* shows the photo as it will be.
-- The small windows are only as large as they need to be, so you can see your character. Drag them anywhere, and drag an edge to change their size.
+- The small windows are only as large as they need to be, so you can see your character. Drag them anywhere, and drag an edge to change their size. In a wider window the pictures are larger, too.
+- Is everything too small or too large for you? *Size of everything* in the settings changes letters, buttons, pictures and windows together.
 - Afterglow needs no other posing tool, and works next to Brio and Ktisis. With Brio you can go back and forth: the pose you made is there as soon as you switch, and undo brings yours back.
 - Everything Afterglow does by itself can be switched off.
 
-To see the changes of every version, click *Afterglow* on the toolbar, then *What's new*. Afterglow also tells you in chat when a new version is out. For that it looks at the download list on GitHub about once an hour, and the settings have a switch to turn it off.
+To see the changes of every version, click the gear on the toolbar, then *What's new*. Afterglow also tells you in chat when a new version is out. For that it looks at the download list on GitHub about once an hour, and the settings have a switch to turn it off.
 
 ## Our own shader
 
@@ -192,6 +201,7 @@ A look is extra work for your graphics card, most of all on a 4K screen. If your
 
 ## If something is wrong
 
+- **Feedback** beside the toolbar tells Chocomisu about a problem in your own words.
 - **Test everything** in the settings, or `/glow test`, tries each part in your own game, puts everything back and says what does not work and why.
 - When something looks wrong, type `/glow wrong` right then. Afterglow writes down what is going on at that moment.
 - **Show the file** in the settings opens the folder with the problem log. Send the newest file to Chocomisu, together with what you did. There are no names in it, and characters are only numbered.
